@@ -5,6 +5,8 @@ import '../domain/models/home_content.dart';
 import 'soprano_content.dart';
 
 abstract class MenuRepository {
+  const MenuRepository();
+
   Future<HomeContent> loadHomeContent();
 
   Future<HomeContentLoadResult> loadHomeContentWithStatus() async {
@@ -49,7 +51,7 @@ class LocalMenuRepository implements MenuRepository {
   }
 }
 
-class ApiMenuRepository implements MenuRepository {
+class ApiMenuRepository extends MenuRepository {
   ApiMenuRepository({Dio? dio}) : _dio = dio ?? _createDio();
 
   final Dio _dio;
@@ -126,7 +128,7 @@ class MenuRepositoryException implements Exception {
   String toString() => message;
 }
 
-class _DefaultRemoteRepository implements MenuRepository {
+class _DefaultRemoteRepository extends MenuRepository {
   const _DefaultRemoteRepository();
 
   @override
