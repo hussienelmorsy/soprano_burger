@@ -1,0 +1,14 @@
+{
+  "name": "soprano-burger-api",
+  "version": "1.0.0",
+  "description": "Small deploy-ready API for Soprano Burger products, offers, socials, and owner admin.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  }
+}

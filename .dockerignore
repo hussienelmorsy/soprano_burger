@@ -1,0 +1,9 @@
+.dart_tool
+.idea
+build
+android/.gradle
+ios/Pods
+macos/Pods
+backend/node_modules
+*.iml
+**/.DS_Store

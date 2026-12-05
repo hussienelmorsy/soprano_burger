@@ -1,0 +1,224 @@
+{
+  "products": [
+    {
+      "id": "classic-burger",
+      "name": "كلاسيك برجر",
+      "description": "سنجل 95 / دبل 135 - عيش راوند - قطعة لحم - كابوتشا - مايونيز - شيدر - خيار مخلل - بطاطس",
+      "price": 95,
+      "category": "beef",
+      "badge": "Smash",
+      "accentColorValue": 4294901760,
+      "imageUrl": "assets/images/products/classic_burger.jpg",
+      "isHotOffer": true,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "ranch-burger",
+      "name": "رانش برجر",
+      "description": "سنجل 99 / دبل 139 - عيش راوند - قطعة لحم - كابوتشا - رانش - شيدر - خيار مخلل - بطاطس",
+      "price": 99,
+      "category": "beef",
+      "badge": "Smash",
+      "accentColorValue": 4294901760,
+      "imageUrl": "assets/images/products/ranch_burger.jpg",
+      "isHotOffer": false,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "cheddar-burger",
+      "name": "شيدر برجر",
+      "description": "سنجل 99 / دبل 139 - عيش راوند - قطعة لحم - كابوتشا - شيدر موزريلا - خيار مخلل - بطاطس",
+      "price": 99,
+      "category": "beef",
+      "badge": "Cheddar",
+      "accentColorValue": 4294944000,
+      "imageUrl": "assets/images/products/cheddar_burger.jpg",
+      "isHotOffer": false,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "mushroom-burger",
+      "name": "مشروم برجر",
+      "description": "سنجل 120 / دبل 155 - عيش راوند - قطعة لحم - كابوتشا - شيدر مشروم - خيار مخلل - بطاطس - رانش",
+      "price": 120,
+      "category": "beef",
+      "badge": "Mushroom",
+      "accentColorValue": 4286267178,
+      "imageUrl": "assets/images/products/mushroom_burger.jpg",
+      "isHotOffer": true,
+      "isTopSelling": false,
+      "isActive": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "chicken-jalapeno",
+      "name": "تشيكن هالبينو",
+      "description": "سنجل 135 / دبل 180 - عيش راوند - قطعة تشيكن - كابوتشا - هالبينو شيدر - تركي مدخن - خيار مخلل - بطاطس - مايونيز",
+      "price": 135,
+      "category": "chicken",
+      "badge": "Chicken",
+      "accentColorValue": 4294901760,
+      "imageUrl": "assets/images/products/chicken_jalapeno.jpg",
+      "isHotOffer": true,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "chicken-ranch",
+      "name": "تشيكن رانش",
+      "description": "سنجل 135 / دبل 180 - عيش راوند - قطعة تشيكن - كابوتشا رانش - تركي مدخن - خيار مخلل - بطاطس",
+      "price": 135,
+      "category": "chicken",
+      "badge": "Chicken",
+      "accentColorValue": 4294901760,
+      "imageUrl": "assets/images/products/chicken_ranch.jpg",
+      "isHotOffer": false,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "chicken-bbq",
+      "name": "تشيكن باربيكيو",
+      "description": "سنجل 135 / دبل 180 - عيش راوند - قطعة تشيكن - كابوتشا باربيكيو - تركي مدخن - خيار مخلل - بطاطس",
+      "price": 135,
+      "category": "chicken",
+      "badge": "BBQ",
+      "accentColorValue": 4286267178,
+      "imageUrl": "assets/images/products/chicken_bbq.jpg",
+      "isHotOffer": false,
+      "isTopSelling": false,
+      "isActive": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "french-chicken",
+      "name": "تشيكن فرنساوي",
+      "description": "عيش فرنساوي - قطعة تشيكن - كابوتشا - شيدر - تركي مدخن - خيار مخلل - بطاطس - مايونيز",
+      "price": 150,
+      "category": "chicken",
+      "badge": "French",
+      "accentColorValue": 4294944000,
+      "imageUrl": "assets/images/products/french_chicken.jpg",
+      "isHotOffer": true,
+      "isTopSelling": false,
+      "isActive": true,
+      "sortOrder": 8
+    },
+    {
+      "id": "smash-fries",
+      "name": "بطاطس سماش",
+      "description": "بطاطس - قطعة لحم - شيدر - هالبينو",
+      "price": 85,
+      "category": "sides",
+      "badge": "Fries Box",
+      "accentColorValue": 4294944000,
+      "imageUrl": "assets/images/products/smash_fries.jpg",
+      "isHotOffer": true,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 9
+    },
+    {
+      "id": "chicken-fries",
+      "name": "بطاطس تشيكن",
+      "description": "بطاطس - قطعة ستربس - شيدر - تركي مدخن - هالبينو",
+      "price": 95,
+      "category": "sides",
+      "badge": "Fries Box",
+      "accentColorValue": 4294901760,
+      "imageUrl": "assets/images/products/chicken_fries.jpg",
+      "isHotOffer": true,
+      "isTopSelling": true,
+      "isActive": true,
+      "sortOrder": 10
+    },
+    {
+      "id": "cheddar-fries",
+      "name": "بطاطس شيدر",
+      "description": "بطاطس - شيدر - هالبينو",
+      "price": 40,
+      "category": "sides",
+      "badge": "Fries Box",
+      "accentColorValue": 4294944000,
+      "imageUrl": "assets/images/products/cheddar_fries.jpg",
+      "isHotOffer": false,
+      "isTopSelling": false,
+      "isActive": true,
+      "sortOrder": 11
+    },
+    {
+      "id": "extra-fries",
+      "name": "اضافة بطاطس",
+      "description": "بطاطس بهارات",
+      "price": 25,
+      "category": "sides",
+      "badge": "Extra",
+      "accentColorValue": 4294944000,
+      "imageUrl": "assets/images/products/extra_fries.jpg",
+      "isHotOffer": false,
+      "isTopSelling": false,
+      "isActive": true,
+      "sortOrder": 12
+    }
+  ],
+  "offers": [
+    {
+      "id": "smash-burger-menu",
+      "title": "Smash Burger",
+      "headline": "SMASH BURGER",
+      "productId": "classic-burger",
+      "price": 95,
+      "isActive": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "chicken-burger-menu",
+      "title": "Chicken Burger",
+      "headline": "CHICKEN BURGER",
+      "productId": "chicken-jalapeno",
+      "price": 135,
+      "isActive": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "fries-box-menu",
+      "title": "Fries Box",
+      "headline": "FRIES BOX",
+      "productId": "chicken-fries",
+      "price": 95,
+      "isActive": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "mushroom-double",
+      "title": "Mushroom Double",
+      "headline": "DOUBLE SMASH",
+      "productId": "mushroom-burger",
+      "price": 155,
+      "isActive": true,
+      "sortOrder": 4
+    }
+  ],
+  "socialLinks": [
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61579857233538"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/sopranoburger/"
+    },
+    {
+      "platform": "WhatsApp",
+      "url": "https://wa.me/201030742192"
+    }
+  ]
+}
