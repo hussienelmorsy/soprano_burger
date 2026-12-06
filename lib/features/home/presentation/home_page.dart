@@ -52,12 +52,6 @@ class _HomePageState extends State<HomePage> {
     return _cart.values.fold(0, (sum, line) => sum + line.quantity);
   }
 
-  Map<String, int> get _cartQuantities {
-    return {
-      for (final entry in _cart.entries) entry.key: entry.value.quantity,
-    };
-  }
-
   @override
   void initState() {
     super.initState();
@@ -67,7 +61,7 @@ class _HomePageState extends State<HomePage> {
   }
 
   Future<void> _loadContent() async {
-    final HomeContentLoadResult result;
+    HomeContentLoadResult result;
 
     try {
       result = await _repository.loadHomeContentWithStatus();
@@ -311,7 +305,6 @@ class _HomePageState extends State<HomePage> {
                       offersKey: _offersKey,
                       products: _content.products,
                       offers: _content.offers,
-                      cartQuantities: _cartQuantities,
                       onAddToCart: _addToCart,
                       onViewFullMenu: () => _scrollTo(_menuKey),
                     ),
@@ -393,3 +386,4 @@ class _ConnectionNotice extends StatelessWidget {
     );
   }
 }
+
