@@ -1,16 +1,63 @@
-# soprano_burger
+# Soprano Burger
 
-A new Flutter project.
+Ordering site for Soprano Burger, a burger restaurant in Egypt. Built with Flutter Web, in Arabic and English with full RTL support.
 
-## Getting Started
+**Live demo:** https://hussienelmorsy.github.io/soprano_burger/
 
-This project is a starting point for a Flutter application.
+The demo has no backend attached, so it shows the saved menu ("Showing a saved menu for now") and orders still open WhatsApp.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Menu, offers and categories loaded from the API, with a saved fallback menu when the API is unreachable
+- Cart with quantities and customer details, and a delivery address taken from browser geolocation plus reverse geocoding
+- The order reaches the restaurant as a formatted WhatsApp message; there is no online payment
+- Owner admin page at `/admin`: email and password login, then create, edit and delete products and offers
+- Arabic and English with RTL switching
+- Responsive layout for phone and desktop
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Stack
+
+Flutter (Dart SDK ^3.9), with `dio` for HTTP and `url_launcher` for WhatsApp and phone links. Browser geolocation is reached through a conditional import (`dart:html` on web). State is plain `StatefulWidget` plus an `InheritedWidget` for language, with no state-management package.
+
+`backend/` is a small Node 18 API with no dependencies: `node:http`, a JSON file store in `backend/data/database.json`, and HMAC-signed bearer tokens.
+
+## Run locally
+
+```bash
+flutter pub get
+flutter run -d chrome --dart-define=API_BASE_URL=http://localhost:8080
+```
+
+Without `--dart-define=API_BASE_URL` the app runs on its saved menu.
+
+Backend:
+
+```bash
+cd backend
+cp .env.example .env   # set OWNER_EMAIL, OWNER_PASSWORD and JWT_SECRET
+npm start
+```
+
+## Tests
+
+```bash
+flutter test
+```
+
+## Project layout
+
+```
+lib/core/            theme, network config, localization, breakpoints
+lib/features/home/   menu, cart, order draft, delivery location
+lib/features/admin/  owner login and content management
+backend/             Node API, env example, JSON data file
+.github/workflows/   build and deploy to GitHub Pages
+```
+
+## Deployment
+
+A push to `main` runs the workflow: `flutter pub get`, `flutter analyze --no-fatal-infos`, `flutter test`, then `flutter build web --release --base-href /soprano_burger/` and publishes `build/web` to GitHub Pages.
+
+## Security note
+
+Admin access is only as strong as the backend. `OWNER_PASSWORD` and `JWT_SECRET` come from the environment and fall back to placeholder values in the code, so both must be set before running it in public. The login route has no rate limiting, and the token is an HMAC-signed value rather than a standard JWT.
