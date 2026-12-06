@@ -44,7 +44,7 @@ class LocalMenuRepository implements MenuRepository {
 
   @override
   Future<HomeContentLoadResult> loadHomeContentWithStatus() async {
-    return const HomeContentLoadResult(
+    return HomeContentLoadResult(
       content: SopranoContent.fallbackContent,
       source: HomeContentSource.local,
     );
@@ -142,6 +142,7 @@ String _networkMessage(DioException error) {
     case DioExceptionType.connectionTimeout:
     case DioExceptionType.receiveTimeout:
     case DioExceptionType.sendTimeout:
+    case DioExceptionType.transformTimeout:
       return 'Connection timed out.';
     case DioExceptionType.connectionError:
     case DioExceptionType.unknown:
