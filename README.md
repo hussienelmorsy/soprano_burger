@@ -6,6 +6,16 @@ Ordering site for Soprano Burger, a burger restaurant in Egypt. Built with Flutt
 
 The demo has no backend attached, so it shows the saved menu ("Showing a saved menu for now") and orders still open WhatsApp.
 
+## Screenshots
+
+Taken from the live demo at 390x844 (iPhone 12/13 size).
+
+| Menu | Cart | Order | Owner login |
+| --- | --- | --- | --- |
+| ![Menu](docs/screenshots/menu.png) | ![Cart](docs/screenshots/cart.png) | ![Order](docs/screenshots/order.png) | ![Owner login](docs/screenshots/admin.png) |
+
+The owner login is the admin entry point. The panel behind it needs the backend running, so the public demo stops at the sign-in screen.
+
 ## Features
 
 - Menu, offers and categories loaded from the API, with a saved fallback menu when the API is unreachable
