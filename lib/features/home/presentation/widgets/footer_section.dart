@@ -221,35 +221,62 @@ class _CallBlock extends StatelessWidget {
 
   final VoidCallback onCallTap;
 
+  /// Design width of the block. The phone number is a single unbreakable token,
+  /// so the block never grows past this and the number scales down instead.
+  static const double _maxWidth = 200;
+
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      width: 170,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Text(
-            'Talk to us',
-            style: TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
-          ),
-          const SizedBox(height: 8),
-          TextButton.icon(
-            onPressed: onCallTap,
-            style: TextButton.styleFrom(
-              foregroundColor: Colors.white,
-              padding: EdgeInsets.zero,
-              alignment: Alignment.centerLeft,
-              textStyle: const TextStyle(
-                color: Colors.white,
-                fontWeight: FontWeight.w900,
-                fontSize: 25,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        // The footer's Wrap can leave this column less room than the number
+        // needs at its design size, which used to make the digits wrap in the
+        // middle of the number. Take the width on offer (up to the design
+        // width) and let the number shrink rather than break.
+        final width = constraints.maxWidth < _maxWidth
+            ? constraints.maxWidth
+            : _maxWidth;
+
+        return SizedBox(
+          width: width,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'Talk to us',
+                style: TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w800,
+                ),
               ),
-            ),
-            icon: const Icon(Icons.phone_in_talk_rounded),
-            label: const Text('01030742192'),
+              const SizedBox(height: 8),
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  onPressed: onCallTap,
+                  style: TextButton.styleFrom(
+                    foregroundColor: Colors.white,
+                    padding: EdgeInsets.zero,
+                    alignment: Alignment.centerLeft,
+                    textStyle: const TextStyle(
+                      color: Colors.white,
+                      fontWeight: FontWeight.w900,
+                      fontSize: 25,
+                    ),
+                  ),
+                  icon: const Icon(Icons.phone_in_talk_rounded),
+                  label: const Text(
+                    '01030742192',
+                    maxLines: 1,
+                    softWrap: false,
+                  ),
+                ),
+              ),
+            ],
           ),
-        ],
-      ),
+        );
+      },
     );
   }
 }
